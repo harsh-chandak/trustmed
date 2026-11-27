@@ -1,9 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/card-light.png">
-  <img src="assets/card-light.png" alt="TrustMed. Answers drug questions by traversing a medical knowledge graph instead of matching text against it. 354 thousand medical concepts, over 23 million graph relationships, sourced from UMLS RxNorm and SNOMED CT. Built with Rasa, Neo4j, Python and openFDA.">
-</picture>
-
 # TrustMed — Drug Knowledge Assistant
 
 [![Fifteen seconds: 354,029 medical concepts and over 23 million relationships, answered by traversing a graph rather than matching text](assets/brag.gif)](https://github.com/harsh-chandak/trustmed/blob/main/assets/brag.mp4)
